@@ -6,11 +6,11 @@ Le Pixel Humain, c'est un peu vous et moi dans l'océan des Pixels. Un pixel, ("
 
 ## Quelle différence avec FaceBook ?
 
-Pixel Humain est inscrit dans le participatif, dans tous les domaines : cartographie, blog, site web, hébergement pour de grosses applications. Il est aussi ouvert au libre, le code est donc public. Il encourage aussi les rencontres, de gré à gré, sans 
+Pixel Humain est inscrit dans le participatif, dans tous les domaines : cartographie, blog, site web, hébergement pour de grosses applications. Il est aussi ouvert au libre, le code est donc public. Il encourage aussi les rencontres, de gré à gré, sans infiltration de la part de la structure articulant les informations. 
 
 ## Qui peut l'utiliser ?
 
-A l'origine Pixel Humain est prévu pour des structures de tailles moyennes (associations), pour les aider à constituer et animer le corps de leurs participants. Il est ici démultiplié, et les différents corps sont ainsi en cohabitation dans des "infosystèmes" comparable. Chaque organisation étant différente (en objet et en forme), le code libre permet de s'adapté à chaque cas de figure. 
+A l'origine Pixel Humain est prévu pour des structures de tailles moyennes (associations), pour les aider à constituer et animer le corps de leurs membres. Il est ici démultiplié, et les différents corps sont ainsi en cohabitation dans des "infosystèmes" comparable. Chaque organisation étant différente (en objet et en forme), le code libre permet de s'adapté à chaque cas de figure. 
 
 ## Pour quoi faire ?
 
