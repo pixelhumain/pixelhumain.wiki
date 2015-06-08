@@ -22,5 +22,6 @@ Les données sont hébergées par Pixel Humain.
 
 ## A qui appartient Pixel Humain?
 
+Pixel Humain appartient à ses sociétaires. 
 
 
