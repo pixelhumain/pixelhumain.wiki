@@ -10,7 +10,7 @@ Pixel Humain est inscrit dans le participatif, dans tous les domaines : cartogra
 
 ## Qui peut l'utiliser ?
 
-A l'origine Pixel Humain est prévu pour des structures de tailles moyennes (associations), pour les aider à constituer et animer le corps de leurs membres. Il est ici démultiplié, et les différents corps sont ainsi en cohabitation dans des "infosystèmes" comparable. Chaque organisation étant différente (en objet et en forme), le code libre permet de s'adapté à chaque cas de figure. 
+A l'origine Pixel Humain est prévu pour des structures de tailles moyennes (associations), pour les aider à constituer et animer le corps de leurs membres. Il est ici démultiplié, et les différents corps sont ainsi en cohabitation dans des "infosystèmes" comparable. Chaque organisation étant différente (en objet et en forme), le code libre permet de s'adapter à chaque figure. 
 
 ## Pour quoi faire ?
 
