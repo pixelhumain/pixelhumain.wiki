@@ -1,4 +1,6 @@
-page ouverte pour commencer la FAQ du PixelHumain 
+--EN CONSTRUCTION--
+
+
 
 ## C'est quoi le Pixel Humain ?
 
