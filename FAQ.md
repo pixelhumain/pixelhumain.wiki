@@ -17,7 +17,7 @@
 
 
 
-## Où sont héberger mes données ?
+## Où sont hébergées mes données ?
  
 
 ## A qui appartient Pixel Humain?
